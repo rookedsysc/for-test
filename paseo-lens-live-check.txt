@@ -1,0 +1,6 @@
+Paseo Lens disposable test fixture
+The next three lines are the multiline review target.
+Line three keeps the anchor stable.
+Line four ends the multiline review target.
+Line five remains outside the selected range.
+This file has no production behavior.
